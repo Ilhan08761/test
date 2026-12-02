@@ -230,12 +230,31 @@ tbody tr.hidden {
     padding: 10px;
   }
   .container {
-    padding: 24px 20px;
+    padding: 24px 16px;
   }
   h1 {
     font-size: 1.75rem;
   }
   h2 {
     font-size: 1.3rem;
+  }
+
+  /* Кнопки фильтра в одну строку на мобильных */
+  .filter-controls {
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+
+  .filter-btn {
+    padding: 6px 8px;
+    font-size: 0.78rem;
+    white-space: nowrap;
+    flex: 1 1 auto;
+    text-align: center;
+  }
+
+  .btn-outline {
+    padding: 6px 10px;
+    font-size: 0.8rem;
   }
 }
